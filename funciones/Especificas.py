@@ -5,9 +5,9 @@ def carga():
     retornados por medio de la propia funcion
     """
     x=0
+    lista=[0]
+    lista*=8
     while x < 8:
-        lista=[0]
-        lista*=8
         esnumero=True
         numero=input("Ingrese la cantidad de avistamientos:")
         for i in numero:
@@ -18,7 +18,7 @@ def carga():
         else:
             lista[x]=int(numero)
             x+=1
-    return(lista)
+    return lista
 
 def reportegeneral(lista,abc):
     """
