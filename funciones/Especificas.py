@@ -52,4 +52,14 @@ def promedio(lista):
         suma+=i
     return suma/len(lista)
 
+def numeromenor(lista):
+    """
+    Nos permite saber el numero menor de una lista
+    """
+    nummenor=lista[0]
+    for i in range(len(lista)):
+        if lista[i] < nummenor:
+            nummenor=lista[i]
+    return nummenor
+
 
